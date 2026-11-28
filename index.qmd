@@ -1,5 +1,13 @@
 ---
-title: "sid-r05.github.io"
+title: "Siddhant Madannavar"
+about: 
+  template: jolla
+  image: profile.jpg
+  links:
+  - icon: github
+    href: https://github.com/sid-r05
+---
+Final Year econometrics and computer science student Monash University. 
 ---
 
 This is a Quarto website.

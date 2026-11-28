@@ -3,12 +3,13 @@ project:
   output-dir: docs
 
 website:
-  title: "sid-r05.github.io"
+  title: "Sid | Econometrics & Quant"
   navbar:
     left:
       - href: index.qmd
         text: Home
       - about.qmd
+      - projects.qmd
 
 format:
   html:
