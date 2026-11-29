@@ -2,8 +2,17 @@
 title: "About"
 ---
 
-About this site
+This site hosts projects created by Siddhant Madannavar. \
+The projects revolve around time series analysis and quantitative streams on data from financial and forex markets. \
+\
+About Siddhant Madannavar: \
+A final year student at Monash University\
+Education: \
+- Bachelor of Commerce and Bachelor of Computer Science \| 2025 - Present\
+**Relevant units**
 
-```{r}
-1 + 1
-```
+- **Econometrics:** ETF2100 Introductory Econometrics¹, ETC3400 Principles of Econometrics, ETC3460 Financial Econometrics, ETC3450 Applied Time Series Econometrics.
+
+- **Mathematics and statistics:** ETC2440 Mathematics for Economics and Business, ETC2520 Probability and Statistical Inference for Economics and Business, MTH3251 Financial Mathematics.
+
+- **Programming and data:** FIT1045 Introduction to Programming, FIT1008 Fundamentals of Algorithms, FIT2004 Algorithms and Data Structures, FIT2179 Data Visualisation, FIT2086 Modelling for Data Analysis, FIT2094 Databases.
